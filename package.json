@@ -1,0 +1,11 @@
+{
+   "name": "vercel-xhttp-relay-clean",
+   "version": "2.0.0",
+   "private": true,
+   "engines": {
+      "node": ">=18"
+   },
+   "dependencies": {
+      "vercel": "^52.0.0"
+   }
+}
